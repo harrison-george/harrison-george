@@ -40,6 +40,10 @@ $\large\color{#266954}{\textsf{bit of a fan of george harrison, a bit of paul as
 $\large\color{#266954}{\textsf{big ol' fan of the beatles in total, mate. quite good music to me!}}$
 
 
+$\large\color{#266954}{\textsf{I enjoy the whole era of the 60's-70's in total also.}}$
+
+
+$\large\color{#266954}{\textsf{especially, buddy holly.}}$
 
 
 
