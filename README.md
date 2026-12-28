@@ -89,7 +89,7 @@ $\large\color{#266954}{\textsf{heavily discourage anyone who is parasocial with 
 
 
 
-$\large\color{#266954}{\textsf{anyways, thats all for now, i will update this heavily in the future, i just tend to do my githubs late at night}}$
+$\large\color{#266954}{\textsf{anyways, thats all for now, i will update this heavily in the future at some point i believe,}}$
 
 
 
