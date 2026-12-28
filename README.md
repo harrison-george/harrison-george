@@ -90,7 +90,11 @@ $\large\color{#266954}{\textsf{i just tend to do my githubs late at night, and d
 
 
 
+[all other banners](https://www.tumblr.com/blackbirdatdawn)          ᶻ 𝗓 𐰁 .ᐟ          [final banner](https://www.tumblr.com/fiimur) 
 
+
+
+<img width="1280" height="127" alt="tumblr_b2e87b4a0f44e00f100523ef7b26a464_045eeba8_1280" src="https://github.com/user-attachments/assets/6c4756c5-9ed1-4d11-abd1-48711532d7ca" />
 
 
 
