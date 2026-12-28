@@ -5,7 +5,8 @@
 
 
   
-<img width="1280" height="102" alt="tumblr_566c4d50a01396c2f5892fcc9f4d9853_1dc09fcd_1280" src="https://github.com/user-attachments/assets/e5b3b404-c758-494b-8d38-063639be5a47" />
+<img width="400" height="204" alt="tumblr_d2b8f2bc097099265702355160f3867a_338c65e7_400" src="https://github.com/user-attachments/assets/f652c807-9c51-462c-aa67-4f452ef9f02e" />
+
 
 
 
