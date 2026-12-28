@@ -26,6 +26,15 @@ $\large\color{#266954}{\textsf{feel so free to c+h w/ me i don't mind at all!}}$
 
 
 
+<img width="440" height="223" alt="tumblr_d9f4459c1e76f27e0b6eb591dec6aae1_d28c32eb_400" src="https://github.com/user-attachments/assets/aebd46da-938a-4548-b4a8-19602b4acf23" />
+
+
+
+
+
+
+
+
 <img width="1280" height="103" alt="tumblr_7884dbcfb4dc9a6695b1ff907f2ce6d7_3eadf436_1280" src="https://github.com/user-attachments/assets/8fc02305-f72e-4d71-b20f-86dcc4f93f01" />
 
 </div>
