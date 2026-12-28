@@ -47,6 +47,51 @@ $\large\color{#266954}{\textsf{especially, buddy holly.}}$
 
 
 
+<img width="1280" height="129" alt="tumblr_dc87ee5e0d8c10c02905869b2326caa7_778ec5f2_1280" src="https://github.com/user-attachments/assets/0fa9bd2b-3e87-4f23-90ab-991e66754253" />
+
+
+
+$\large\color{#266954}{\textsf{I don't believe I am the number one fan of neither george, nor paul,}}$
+
+
+$\large\color{#266954}{\textsf{and nor do i want any fans after me for thinking i am the 'number one fan'}}$
+
+
+$\large\color{#266954}{\textsf{heavily discourage anyone who is parasocial with a dead guy, and a 80 yr old to interact.}}$
+
+
+
+
+
+
+
+<img width="374" height="277" alt="tumblr_f3220e7923979d24da0abb88910ce7de_166b0138_400" src="https://github.com/user-attachments/assets/1b8cf3a1-dab0-4c27-af54-290f50d6bddf" />
+
+
+
+
+<img width="1000" height="100" alt="tumblr_b88e1548e783327b1b049f4e16487196_c2542faa_1280" src="https://github.com/user-attachments/assets/e17dd7e6-0363-441b-861d-d99792eb950d" />
+
+
+
+
+
+$\large\color{#266954}{\textsf{anyways, thats all for now, i will update this heavily in the future, i just tend to do my githubs late at night}}$
+
+
+
+$\large\color{#266954}{\textsf{i just tend to do my githubs late at night, and don't feel like finishing them totally.}}$
+
+
+
+
+
 <img width="1280" height="103" alt="tumblr_7884dbcfb4dc9a6695b1ff907f2ce6d7_3eadf436_1280" src="https://github.com/user-attachments/assets/8fc02305-f72e-4d71-b20f-86dcc4f93f01" />
+
+
+
+
+
+
 
 </div>
