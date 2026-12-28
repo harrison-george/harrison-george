@@ -54,6 +54,12 @@ $\large\color{#266954}{\textsf{especially, buddy holly.}}$
 
 
 
+
+
+<img width="387" height="287" alt="tumblr_aa68ef1150355fe6732c577ae8940283_b403d997_400" src="https://github.com/user-attachments/assets/df504c8e-9482-49c6-9768-58f99cc9e334" />
+
+
+
 <img width="1280" height="129" alt="tumblr_dc87ee5e0d8c10c02905869b2326caa7_778ec5f2_1280" src="https://github.com/user-attachments/assets/0fa9bd2b-3e87-4f23-90ab-991e66754253" />
 
 
