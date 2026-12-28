@@ -5,7 +5,8 @@
 
 
 
-<img width="1872" height="125" alt="tumblr_c70e2b1a51277b944549ce86487858c6_afb8fdfa_2048" src="https://github.com/user-attachments/assets/93e2e8eb-63c7-45ac-b9e6-203ff341b867" />
+<img width="2048" height="137" alt="tumblr_d2cbcc14a12dad87faea90e78d67e82d_74e99e46_2048" src="https://github.com/user-attachments/assets/97c3bf6c-33f7-418c-8a5a-cebc0b50c9d3" />
+
 
 
 
@@ -101,6 +102,19 @@ $\large\color{#266954}{\textsf{i just tend to do my githubs late at night, and d
 
 
 <img width="1280" height="127" alt="tumblr_b2e87b4a0f44e00f100523ef7b26a464_045eeba8_1280" src="https://github.com/user-attachments/assets/6c4756c5-9ed1-4d11-abd1-48711532d7ca" />
+
+
+
+
+
+
+
+<img width="2048" height="137" alt="tumblr_d2cbcc14a12dad87faea90e78d67e82d_74e99e46_2048" src="https://github.com/user-attachments/assets/d40c9e48-995b-4035-90fe-c6d8a9fd8c40" />
+
+
+
+
+
 
 
 
