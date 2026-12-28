@@ -1,10 +1,16 @@
 
+
 <div align="center">
 
 
 
   
 <img width="300" height="269" alt="tumblr_b3547d189039067df0007692067a28ec_ca2413bf_400" src="https://github.com/user-attachments/assets/525ed37d-4269-4427-a1a2-b9b05cb60cb0" />
+
+
+
+<img width="1280" height="103" alt="tumblr_7884dbcfb4dc9a6695b1ff907f2ce6d7_3eadf436_1280" src="https://github.com/user-attachments/assets/8fc02305-f72e-4d71-b20f-86dcc4f93f01" />
+
 
 
 $\large\color{#266954}{\textsf{hey babez !!}}$
