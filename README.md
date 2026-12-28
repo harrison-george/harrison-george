@@ -16,13 +16,13 @@
 
 
 
-$\large\color{#266954}{\textsf{hey babez !!}}$
+$\large\color{#266954}{\textsf{hey there babez !!}}$
 
 
 $\large\color{#266954}{\textsf{my name is will, tom or the doctor. I don't mind george or harrison either too much.}}$
 
 
-
+$\large\color{#266954}{\textsf{feel so free to c+h w/ me i don't mind at all!}}$
 
 
 
