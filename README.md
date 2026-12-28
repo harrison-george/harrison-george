@@ -37,7 +37,7 @@ $\large\color{#266954}{\textsf{feel so free to c+h w/ me i don't mind at all!}}$
 $\large\color{#266954}{\textsf{bit of a fan of george harrison, a bit of paul as well!!}}$
 
 
-$\large\color{#266954}{\textsf{bit ol' fan of the beatles in total mate. quite good music to me!}}$
+$\large\color{#266954}{\textsf{big ol' fan of the beatles in total, mate. quite good music to me!}}$
 
 
 
